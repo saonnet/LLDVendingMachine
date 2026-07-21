@@ -1,4 +1,4 @@
-package com.saonnet.lld;
+package com.saonnet.lld.entity;
 
 import java.math.BigDecimal;
 
@@ -38,5 +38,13 @@ public class Transaction {
 
     public void setAmount(BigDecimal amount) {
         this.amount = amount;
+    }
+
+    @Override
+    public String toString() {
+        return "Transaction{" +
+                "product=" + product +
+                ", amount=" + amount +
+                '}';
     }
 }

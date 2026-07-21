@@ -1,4 +1,4 @@
-package com.saonnet.lld;
+package com.saonnet.lld.entity;
 
 public class Rack {
 
@@ -38,5 +38,14 @@ public class Rack {
 
     public boolean isEmpty() {
         return availableQuantity == 0;
+    }
+
+    @Override
+    public String toString() {
+        return "Rack{" +
+                "rackId='" + rackId + '\'' +
+                ", product=" + product +
+                ", availableQuantity=" + availableQuantity +
+                '}';
     }
 }

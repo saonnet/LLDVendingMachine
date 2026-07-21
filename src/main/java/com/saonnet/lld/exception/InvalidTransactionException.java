@@ -1,4 +1,4 @@
-package com.saonnet.lld;
+package com.saonnet.lld.exception;
 
 public class InvalidTransactionException extends Exception {
 

@@ -1,4 +1,4 @@
-package com.saonnet.lld;
+package com.saonnet.lld.exception;
 
 public class InvalidStateException extends Exception {
 

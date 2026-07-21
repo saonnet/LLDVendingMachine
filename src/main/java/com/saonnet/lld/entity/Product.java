@@ -1,4 +1,4 @@
-package com.saonnet.lld;
+package com.saonnet.lld.entity;
 
 import java.math.BigDecimal;
 
@@ -36,5 +36,14 @@ public class Product {
 
     public void setUnitPrice(BigDecimal unitPrice) {
         this.unitPrice = unitPrice;
+    }
+
+    @Override
+    public String toString() {
+        return "Product{" +
+                "productId='" + productId + '\'' +
+                ", name='" + name + '\'' +
+                ", unitPrice=" + unitPrice +
+                '}';
     }
 }
